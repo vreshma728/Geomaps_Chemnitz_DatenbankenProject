@@ -1,0 +1,103 @@
+/* Container holding the search input */
+.search-bar-container {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  z-index: 1100;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* The actual input box */
+.search-input {
+  width: 120%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 30px;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: white;
+}
+
+.search-input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.search-input:focus {
+  border-color: #4e54c8;
+  box-shadow: 0 4px 12px rgba(78, 84, 200, 0.4);
+}
+
+.search-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  background: white;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border: 1px solid #ddd;
+  border-top: none;
+  list-style: none;
+  padding: 0;
+  z-index: 1200;
+}
+
+
+.search-suggestion-item {
+  padding: 12px 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+
+.search-suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.search-suggestion-item:hover,
+.search-suggestion-item.focused {
+  background-color: #f0f4ff;
+  color: #2a47d0;
+}
+
+/* Name of place */
+.suggestion-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #222;
+}
+
+/* Category text */
+.suggestion-category {
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+}
+
+/* Website or link text */
+.suggestion-website {
+  font-size: 13px;
+  color: #4e54c8;
+  text-decoration: underline;
+  cursor: pointer;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.suggestion-website:hover {
+  color: #2a3eb1;
+}

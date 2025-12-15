@@ -1,0 +1,137 @@
+/* Page background */
+body {
+  background-color: #f3f0f871;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.fp-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 16px;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Title */
+.fp-title {
+  text-align: center;
+  font-size: 2.25rem;
+  margin-bottom: 24px;
+}
+
+/* Empty state */
+.fp-empty {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-bottom: 32px;
+}
+
+/* Error box */
+.fp-error {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 16px;
+  background: #fee2e2;
+  color: #9b1c1c;
+  border: 1px solid #fca5a5;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* Grid layout */
+.fp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* Card */
+.fp-card {
+  background: lightblue;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+/* Card header */
+.fp-card-header {
+  padding: 16px;
+  border-bottom: 1px solid #ececec;
+}
+
+.fp-name {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #111;
+}
+
+/* Details */
+.fp-details {
+  flex-grow: 1;
+  padding: 16px;
+  margin: 0;
+}
+
+.fp-details div {
+  display: flex;
+  margin-bottom: 12px;
+}
+
+.fp-details dt {
+  width: 80px;
+  font-weight: 600;
+  color: #555;
+}
+
+.fp-details dd {
+  margin: 0;
+  color: #333;
+}
+
+/* Links */
+.fp-link {
+  color: #1d4ed8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.fp-link:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* Remove button */
+.fp-remove-btn {
+  margin: 16px;
+  padding: 10px 16px;
+  align-self: flex-start;
+  background: transparent;
+  border: 2px solid #e53e3e;
+  color: #e53e3e;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+.fp-remove-btn svg {
+  margin-right: 6px;
+}
+
+.fp-remove-btn:hover {
+  background: #e53e3e;
+  color: #fff;
+}

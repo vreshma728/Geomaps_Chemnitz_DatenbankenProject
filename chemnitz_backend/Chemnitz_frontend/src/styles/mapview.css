@@ -1,0 +1,159 @@
+/* Panel container fixed on top-left */
+.map-panel {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 320px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 1000;
+  max-height: 75vh;
+  overflow-y: auto;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* Tabs header */
+.tabs-header {
+  display: flex;
+  margin-bottom: 8px;
+  user-select: none;
+}
+
+/* Tab buttons */
+.tab-button {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s;
+}
+
+.tab-button:hover {
+  background: #ddd;
+}
+
+.tab-button.active {
+  background: #fff;
+  border-bottom: 2px solid #2980b9;
+  font-weight: 700;
+}
+
+/* Tab content */
+.tabs-content {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+/* Search Bar and suggestions */
+.search-bar-container {
+  position: relative;
+  width: 50%;
+  margin-left: -400px;
+  margin-top: -40px;
+}
+
+.search-input {
+  width: 120%;
+  padding: 10px 10px;
+  border-radius: 4px;
+  border: 2px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  
+}
+
+.search-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+  max-height: 500px;
+  overflow-y: auto;
+  border-radius: 0 0 4px 4px;
+  z-index: 1100;
+  box-sizing: border-box;
+}
+
+.search-suggestion-item {
+  padding: 6px 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid #eee;
+}
+
+.search-suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.search-suggestion-item.focused,
+.search-suggestion-item:hover {
+  background-color: #e6f0ff;
+}
+
+.suggestion-name {
+  font-weight: 600;
+  color: #222;
+}
+
+.suggestion-category,
+.suggestion-website {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Insights styling */
+.insights-container {
+  font-size: 14px;
+  color: #333;
+}
+
+.insight-tab {
+  padding: 6px 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: default;
+  user-select: none;
+}
+.mapview-favorites-btn {
+  background-color: #2980b9;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  margin-left: 10px;
+  height:40px;
+  width: 100px;
+}
+
+.mapview-favorites-btn:hover {
+  background-color: #1f6391;
+}
+.mapview-location-btn {
+  padding: 4px 16px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.3s;
+  height:40px;
+  width:150px;
+  font-family: monospace;
+}
+
+.mapview-location-btn:hover {
+  background-color:grey;
+}
+@import 'leaflet-routing-machine/dist/leaflet-routing-machine.css';
